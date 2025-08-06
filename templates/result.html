@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>index file</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .result-box {
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 30px; /* space below the heading */
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+            margin-top: 10px; /* extra spacing from the heading */
+        }
+
+        .pass {
+            color: green;
+        }
+
+        .fail {
+            color: red;
+        }
+    </style>
+    </head>
+    <body>
+        <h2>Result</h2>
+        {% if score >= 50 %}
+        <p> you are  pass with {{score}}% marsk</p>
+        {% else %}
+        <p> you fail with {{score}}% marsk</p>
+        {%endif%}
+    </body>
+</html>

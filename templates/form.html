@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Form</title>
+  <link rel="stylesheet" href={{ url_for('static',filename='css/style.css')}}>
+ <script>
+    alert("hi bro")
+ </script>
+</head>
+<body>
+  <h2>Marsk sheet Form</h2>
+  <form action="/submit" method="post">
+    <label for="math">Math:</label>
+    <input type="text" id="math" name="math" value="0"><br><br>
+
+    <label for="python">Python:</label>
+    <input type="text" id="python" name="python" value="0"><br><br>
+
+    <label for="java">Java:</label>
+    <input type="text" id="java" name="java" value="0"><br><br>
+
+    <label for="datascience">DataScience:</label>
+    <input type="text" id="datascience" name="datascience" value="0"><br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
